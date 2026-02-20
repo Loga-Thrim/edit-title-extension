@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Page Title</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📝 Edit Page Title</h1>
+    
+    <div class="add-rule">
+      <h2>Add New Rule</h2>
+      <div class="form-group">
+        <label for="pattern">URL Pattern</label>
+        <input type="text" id="pattern" placeholder="e.g., google.com">
+      </div>
+      <div class="form-group">
+        <label for="newTitle">New Title</label>
+        <input type="text" id="newTitle" placeholder="e.g., my search">
+      </div>
+      <div class="form-group">
+        <label for="faviconUrl">Favicon URL <span class="optional">(optional)</span></label>
+        <input type="text" id="faviconUrl" placeholder="e.g., https://example.com/icon.png">
+      </div>
+      <button id="addRule" class="btn-primary">Add Rule</button>
+    </div>
+
+    <div class="rules-list">
+      <h2>Saved Rules</h2>
+      <div id="rulesList"></div>
+      <p id="noRules" class="no-rules">No rules yet. Add one above!</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
